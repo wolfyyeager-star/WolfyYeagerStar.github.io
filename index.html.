@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blind Gaming</title>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Rajdhani', sans-serif;
+    color: #fff;
+    background:
+      radial-gradient(circle at 20% 10%, rgba(190, 140, 255, 0.40), transparent 45%),
+      radial-gradient(circle at 85% 90%, rgba(150, 100, 240, 0.35), transparent 50%),
+      repeating-linear-gradient(115deg, transparent 0 40px, rgba(200, 160, 255, 0.07) 40px 42px),
+      #0b0614;
+    overflow-x: hidden;
+  }
+  .wrap { width: 100%; max-width: 460px; padding: 32px 20px; text-align: center; }
+  .pfp {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #c79bff;
+    box-shadow: 0 0 24px rgba(199, 155, 255, 0.7);
+    margin-bottom: 22px;
+  }
+  h1 {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 2.2rem;
+    line-height: 1.2;
+    text-shadow: 4px 4px 0 #6e3fc4;
+  }
+  h1 span {
+    display: block;
+    color: #d2adff;
+    font-size: 1.4rem;
+    margin-top: 10px;
+    text-shadow: 3px 3px 0 #000;
+  }
+  .tag { margin: 18px 0 30px; font-size: 1.2rem; letter-spacing: 2px; color: #e3ccff; }
+  a.btn {
+    display: block;
+    margin: 14px 0;
+    padding: 16px;
+    font-size: 1.3rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #fff;
+    text-decoration: none;
+    background: rgba(190, 140, 255, 0.12);
+    border: 2px solid #c79bff;
+    border-radius: 10px;
+    box-shadow: 0 0 14px rgba(199, 155, 255, 0.35);
+    transition: transform .15s, background .15s, box-shadow .15s;
+  }
+  a.btn:hover {
+    transform: translateY(-3px) scale(1.02);
+    background: #a974f0;
+    box-shadow: 0 0 26px rgba(199, 155, 255, 0.8);
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <img class="pfp" src="profile.jpg" alt="Blind Gaming">
+    <h1>BLIND<span>GAMING</span></h1>
+    <p class="tag">WATCH · JOIN · FOLLOW</p>
+    <a class="btn" href="https://www.youtube.com/@blindgaming-07/" target="_blank">YouTube</a>
+    <a class="btn" href="https://kick.com/blindgaming07" target="_blank">Kick</a>
+    <a class="btn" href="https://discord.gg/DtRMbtUhd" target="_blank">Discord</a>
+    <a class="btn" href="https://www.instagram.com/blindgaming07/" target="_blank">Instagram</a>
+  </div>
+</body>
+</html>
